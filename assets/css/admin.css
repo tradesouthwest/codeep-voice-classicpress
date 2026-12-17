@@ -1,0 +1,63 @@
+/* Экран озвучки. Стиль wp-admin: он тут и живёт, выглядеть должен своим. */
+
+/* .button в wp-admin задаёт display и перебивает атрибут hidden:
+   «Stop» был виден до запуска озвучки */
+.codeep-voice [hidden] { display: none !important; }
+
+.codeep-voice-lead { max-width: 46em; color: #50575e; }
+
+.codeep-voice-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+
+.codeep-voice-card {
+  background: #fff; border: 1px solid #c3c4c7; border-radius: 4px;
+  padding: 16px 18px; margin: 16px 0;
+}
+.codeep-voice-grid .codeep-voice-card { margin: 0; }
+.codeep-voice-card h2 { font-size: 14px; margin: 0 0 12px; }
+
+.codeep-voice-rows { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; margin: 0; font-size: 13px; }
+.codeep-voice-rows dt { color: #646970; }
+.codeep-voice-rows dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+.codeep-voice-note { color: #646970; font-size: 13px; margin: 10px 0 0; }
+.codeep-voice > .codeep-voice-note { max-width: 60em; margin-bottom: 16px; }
+.codeep-voice-num { font-variant-numeric: tabular-nums; }
+.codeep-voice-badge {
+  display: inline-block; font-size: 11px; line-height: 1.6; padding: 0 7px;
+  border: 1px solid #c3c4c7; border-radius: 9px; color: #646970; vertical-align: 2px;
+}
+.codeep-voice-hint { color: #646970; font-size: 12px; margin-top: 2px; }
+.codeep-voice-w { width: 130px; }
+
+.codeep-voice-bar { height: 8px; background: #dcdcde; border-radius: 4px; overflow: hidden; margin: 12px 0 6px; }
+.codeep-voice-bar > i { display: block; height: 100%; width: 0; background: #2271b1; transition: width .2s; }
+
+.codeep-voice-est { font-size: 15px; margin: 4px 0 10px; }
+.codeep-voice-est strong { font-size: 17px; }
+
+.codeep-voice-warn {
+  border-left: 4px solid #dba617; background: #fcf9e8;
+  padding: 10px 14px; margin: 12px 0; font-size: 13px; max-width: 46em;
+}
+.codeep-voice-ok { color: #007017; font-weight: 600; }
+
+.codeep-voice-state { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; }
+.codeep-voice-state i { width: 9px; height: 9px; border-radius: 50%; background: #a7aaad; flex: 0 0 auto; }
+.codeep-voice-ready i { background: #00a32a; }
+.codeep-voice-stale i { background: #dba617; }
+.codeep-voice-run i { background: #2271b1; animation: codeep-voice-pulse 1.2s ease-in-out infinite; }
+@keyframes codeep-voice-pulse { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) {
+  .codeep-voice-run i { animation: none; }
+  .codeep-voice-bar > i { transition: none; }
+}
+
+.codeep-voice-table td { vertical-align: middle; }
+.codeep-voice-card audio { width: 100%; max-width: 520px; margin-top: 10px; display: block; }
+.codeep-voice-loading { color: #646970; }
+
+.codeep-voice-skipped { font-size: 13px; margin: 0 0 10px; max-width: 46em; }
+.codeep-voice-skipped summary { cursor: pointer; color: #50575e; }
+.codeep-voice-skipped ul { margin: 8px 0 0 2px; }
+.codeep-voice-skipped li { margin: 0 0 4px; color: #50575e; }
+.codeep-voice-skipped .codeep-voice-badge { margin-right: 6px; }

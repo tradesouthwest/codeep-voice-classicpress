@@ -1,0 +1,766 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Plugins - Codeep Voice: Text to Speech MP3 for Posts - Stable (latest release)\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/codeep-voice-for-posts\n"
+"PO-Revision-Date: 2026-11-25 19:00+0000\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: codeep-voice-for-posts.php
+msgid "Codeep Voice: Text to Speech MP3 for Posts"
+msgstr "Codeep Voice: Vorlesefunktion (Text-to-Speech) als MP3 für Beiträge"
+
+#. Plugin URI of the plugin
+#: codeep-voice-for-posts.php
+msgid "https://sdsoftware.io/codeep-voice-for-posts/"
+msgstr "https://sdsoftware.io/codeep-voice-for-posts/"
+
+#. Description of the plugin
+#: codeep-voice-for-posts.php
+msgid "Text to speech for posts with a human-sounding voice, saved as a real MP3. Runs in your browser: no API key, no per-character fees."
+msgstr "Vorlesefunktion (Text-to-Speech) für Beiträge: vertont sie mit natürlich klingender Stimme und speichert sie als MP3-Datei. Läuft im Browser, ohne API-Schlüssel und ohne Gebühren pro Zeichen."
+
+#. Author of the plugin
+#: codeep-voice-for-posts.php
+msgid "SD Software LLC"
+msgstr "SD Software LLC"
+
+#. Author URI of the plugin
+#: codeep-voice-for-posts.php
+msgid "https://sdsoftware.io"
+msgstr "https://sdsoftware.io"
+
+#: includes/class-codeep-voice-admin.php:29
+#: includes/class-codeep-voice-admin.php:30
+msgid "Codeep Voice"
+msgstr "Codeep Voice"
+
+#: includes/class-codeep-voice-admin.php:191
+msgid "Your computer"
+msgstr "Ihr Computer"
+
+#: includes/class-codeep-voice-admin.php:192
+msgid "Graphics"
+msgstr "Grafik"
+
+#: includes/class-codeep-voice-admin.php:193
+msgid "Cores"
+msgstr "Kerne"
+
+#: includes/class-codeep-voice-admin.php:194
+msgid "Memory"
+msgstr "Arbeitsspeicher"
+
+#: includes/class-codeep-voice-admin.php:195
+msgid "Downloads"
+msgstr "Download"
+
+#: includes/class-codeep-voice-admin.php:196
+msgid "acceleration available"
+msgstr "Beschleunigung verfügbar"
+
+#: includes/class-codeep-voice-admin.php:197
+msgid "no acceleration"
+msgstr "keine Beschleunigung"
+
+#: includes/class-codeep-voice-admin.php:198
+msgid "GB"
+msgstr "GB"
+
+#: includes/class-codeep-voice-admin.php:199
+msgid "reading…"
+msgstr "wird ermittelt …"
+
+#: includes/class-codeep-voice-admin.php:200
+msgid "Graphics acceleration is available."
+msgstr "Grafikbeschleunigung ist verfügbar."
+
+#: includes/class-codeep-voice-admin.php:201
+msgid "No graphics acceleration. It will still work, just slower."
+msgstr "Keine Grafikbeschleunigung. Es funktioniert trotzdem, nur langsamer."
+
+#: includes/class-codeep-voice-admin.php:202
+msgid "This voice runs on the processor. Graphics acceleration is not needed and would not make it faster."
+msgstr "Bei dieser Stimme übernimmt der Prozessor die Spracherzeugung. Grafikbeschleunigung ist dafür nicht nötig und bringt keinen Geschwindigkeitsvorteil."
+
+#: includes/class-codeep-voice-admin.php:203
+msgid "not needed for this voice"
+msgstr "für diese Stimme nicht nötig"
+
+#: includes/class-codeep-voice-admin.php:204
+msgid "Graphics acceleration did not start on this computer, so the slower path is being used. Everything still works, it just takes longer."
+msgstr "Auf diesem Computer ließ sich die Grafikbeschleunigung nicht aktivieren. Das Plugin funktioniert trotzdem, braucht aber länger."
+
+#: includes/class-codeep-voice-admin.php:205
+#: includes/class-codeep-voice-editor.php:59
+#: includes/class-codeep-voice-settings.php:363
+msgid "Voice"
+msgstr "Stimme"
+
+#. translators: %s: download size, for example 311 MB
+#: includes/class-codeep-voice-admin.php:207
+msgid "Downloaded once, %s. After that the plugin works offline."
+msgstr "Einmaliger Download (%s). Danach funktioniert das Plugin offline."
+
+#: includes/class-codeep-voice-admin.php:208
+msgid "Prepare the voice"
+msgstr "Stimme vorbereiten"
+
+#: includes/class-codeep-voice-admin.php:209
+msgid "Voice ready"
+msgstr "Stimme bereit"
+
+#: includes/class-codeep-voice-admin.php:210
+msgid "downloading…"
+msgstr "wird heruntergeladen …"
+
+#. translators: 1: megabytes loaded, 2: total megabytes
+#: includes/class-codeep-voice-admin.php:212
+msgid "%1$s of %2$s MB"
+msgstr "%1$s von %2$s MB"
+
+#: includes/class-codeep-voice-admin.php:213
+msgid "measuring your computer, the first run can take up to a minute…"
+msgstr "Die Leistung des Computers wird getestet. Der erste Durchlauf kann bis zu einer Minute dauern …"
+
+#: includes/class-codeep-voice-admin.php:214
+msgid "done"
+msgstr "fertig"
+
+#. translators: %s: error message
+#: includes/class-codeep-voice-admin.php:216
+msgid "did not work: %s"
+msgstr "hat nicht funktioniert: %s"
+
+#: includes/class-codeep-voice-admin.php:217
+msgid "Posts"
+msgstr "Beiträge"
+
+#: includes/class-codeep-voice-admin.php:218
+msgid "Post"
+msgstr "Beitrag"
+
+#: includes/class-codeep-voice-admin.php:219
+msgid "Words"
+msgstr "Wörter"
+
+#: includes/class-codeep-voice-admin.php:220
+msgid "State"
+msgstr "Status"
+
+#: includes/class-codeep-voice-admin.php:221
+msgid "No posts yet."
+msgstr "Noch keine Beiträge."
+
+#: includes/class-codeep-voice-admin.php:222
+msgid "Draft"
+msgstr "Entwurf"
+
+#: includes/class-codeep-voice-admin.php:223
+msgid "Pending"
+msgstr "Ausstehend"
+
+#: includes/class-codeep-voice-admin.php:224
+msgid "Private"
+msgstr "Privat"
+
+#: includes/class-codeep-voice-admin.php:225
+msgid "Scheduled"
+msgstr "Geplant"
+
+#: includes/class-codeep-voice-admin.php:226
+msgid "Not published yet. The player appears once the post does."
+msgstr "Noch nicht veröffentlicht. Der Player erscheint, sobald der Beitrag veröffentlicht ist."
+
+#: includes/class-codeep-voice-admin.php:227
+msgid "loading…"
+msgstr "wird geladen …"
+
+#: includes/class-codeep-voice-admin.php:228
+msgid "No audio"
+msgstr "Kein Audio"
+
+#: includes/class-codeep-voice-admin.php:229
+msgid "Ready"
+msgstr "Bereit"
+
+#: includes/class-codeep-voice-admin.php:230
+msgid "Out of date"
+msgstr "Veraltet"
+
+#: includes/class-codeep-voice-admin.php:231
+msgid "Working"
+msgstr "In Arbeit"
+
+#: includes/class-codeep-voice-admin.php:232
+msgid "The post changed after it was voiced"
+msgstr "Der Beitrag wurde nach der Vertonung geändert"
+
+#. translators: %s: voice name, for example «George — British, male»
+#: includes/class-codeep-voice-admin.php:234
+msgid "Voiced with a different voice: %s"
+msgstr "Mit einer anderen Stimme vertont: %s"
+
+#: includes/class-codeep-voice-admin.php:235
+msgid "Voice it"
+msgstr "Vertonen"
+
+#: includes/class-codeep-voice-admin.php:236
+msgid "Voice it again"
+msgstr "Neu vertonen"
+
+#: includes/class-codeep-voice-admin.php:237
+msgid "Loading the post…"
+msgstr "Beitrag wird geladen …"
+
+#. translators: 1: number of chunks, 2: time estimate
+#: includes/class-codeep-voice-admin.php:239
+msgid "%1$s chunks · about %2$s"
+msgstr "Abschnitte: %1$s · etwa %2$s"
+
+#: includes/class-codeep-voice-admin.php:240
+msgid "The estimate appears once the voice is ready, measured on this computer"
+msgstr "Sobald die Stimme bereit ist, zeigt das Plugin die geschätzte Dauer für diesen Computer an"
+
+#. translators: %s: time estimate
+#: includes/class-codeep-voice-admin.php:242
+msgid "This will take %s. You can switch tabs but do not close this one. You only do it once, and the file stays for good."
+msgstr "Das dauert %s. Sie können den Tab wechseln, aber schließen Sie diesen nicht. Das ist nur einmal nötig, die Datei bleibt dauerhaft erhalten."
+
+#. translators: 1: time on this computer, 2: time on a machine with graphics acceleration
+#: includes/class-codeep-voice-admin.php:244
+msgid "This will take %1$s on this computer, because it has no graphics acceleration. On a machine that has it the same post takes about %2$s."
+msgstr "Ohne Grafikbeschleunigung dauert die Vertonung auf diesem Computer %1$s. Auf einem Gerät mit Grafikbeschleunigung dauert sie für denselben Beitrag etwa %2$s."
+
+#: includes/class-codeep-voice-admin.php:245
+msgid "Open this admin screen on that machine if you have one. Otherwise start with a short post, so you see the result without waiting an hour."
+msgstr "Wenn Sie ein Gerät mit Grafikbeschleunigung haben, öffnen Sie dort diese Seite im Adminbereich. Beginnen Sie sonst mit einem kurzen Beitrag, damit Sie das Ergebnis sehen, ohne eine Stunde zu warten."
+
+#. translators: %s: time estimate
+#: includes/class-codeep-voice-admin.php:247
+msgid "This will take %s. It runs once and the file stays for good, but plan for the wait and do not close this tab."
+msgstr "Das dauert %s. Sie müssen den Beitrag nur einmal vertonen. Die Datei bleibt dauerhaft erhalten. Planen Sie die Wartezeit ein und lassen Sie diesen Tab geöffnet."
+
+#: includes/class-codeep-voice-admin.php:248
+msgid "starting…"
+msgstr "wird gestartet …"
+
+#: includes/class-codeep-voice-admin.php:249
+msgid "Prepare the voice and start"
+msgstr "Stimme vorbereiten und starten"
+
+#: includes/class-codeep-voice-admin.php:250
+msgid "Optional: voicing a post will do this on its own."
+msgstr "Optional: Beim Vertonen eines Beitrags geschieht das automatisch."
+
+#: includes/class-codeep-voice-admin.php:251
+msgid "preparing the voice first…"
+msgstr "zuerst wird die Stimme vorbereitet …"
+
+#: includes/class-codeep-voice-admin.php:252
+msgid "stopping, finishing the current chunk…"
+msgstr "wird angehalten, der aktuelle Abschnitt wird noch fertiggestellt …"
+
+#: includes/class-codeep-voice-admin.php:253
+msgid "stopped, what is done is saved, press again to continue"
+msgstr "Angehalten. Der Fortschritt ist gespeichert. Zum Fortsetzen erneut klicken."
+
+#: includes/class-codeep-voice-admin.php:254
+msgid "Continue"
+msgstr "Fortsetzen"
+
+#: includes/class-codeep-voice-admin.php:255
+msgid "Prepare the voice and continue"
+msgstr "Stimme vorbereiten und fortsetzen"
+
+#. translators: 1: chunks already voiced, 2: total chunks
+#: includes/class-codeep-voice-admin.php:257
+msgid "%1$s of %2$s chunks were done before. Voicing continues from there."
+msgstr "%1$s von %2$s Abschnitten waren bereits fertig. Die Vertonung wird dort fortgesetzt."
+
+#. translators: 1: current chunk, 2: total chunks, 3: time left
+#: includes/class-codeep-voice-admin.php:259
+msgid "chunk %1$s of %2$s · about %3$s left"
+msgstr "Abschnitt %1$s von %2$s · noch etwa %3$s"
+
+#. translators: %s: percentage
+#: includes/class-codeep-voice-admin.php:261
+msgid "encoding MP3… %s%%"
+msgstr "MP3 wird kodiert … %s %%"
+
+#: includes/class-codeep-voice-admin.php:262
+msgid "Stop"
+msgstr "Anhalten"
+
+#. translators: %s: file name
+#. translators: 1: file name, 2: how long it actually took
+#: includes/class-codeep-voice-admin.php:265
+msgid "In the media library: %1$s · took %2$s"
+msgstr "In der Mediathek: %1$s · Dauer: %2$s"
+
+#. translators: %s: duration and size, for example «8 sec, 56 KB»
+#: includes/class-codeep-voice-admin.php:267
+msgid "A file already exists: %s."
+msgstr "Es gibt bereits eine Datei: %s."
+
+#: includes/class-codeep-voice-admin.php:268
+msgid "A file already exists."
+msgstr "Es gibt bereits eine Datei."
+
+#: includes/class-codeep-voice-admin.php:269
+msgid "bytes"
+msgstr "Bytes"
+
+#: includes/class-codeep-voice-admin.php:270
+msgid "KB"
+msgstr "KB"
+
+#: includes/class-codeep-voice-admin.php:271
+msgid "MB"
+msgstr "MB"
+
+#: includes/class-codeep-voice-admin.php:272
+msgid "The plugin did not pass its settings. Reload the page."
+msgstr "Das Plugin hat seine Einstellungen nicht übergeben. Laden Sie die Seite neu."
+
+#: includes/class-codeep-voice-admin.php:273
+msgid "unknown"
+msgstr "unbekannt"
+
+#: includes/class-codeep-voice-admin.php:274
+msgid "seconds"
+msgstr "Sekunden"
+
+#. translators: short for minutes, shown as «2 min 50 sec»
+#. translators: short for minutes, shown as «8 min 12 sec»
+#: includes/class-codeep-voice-admin.php:276
+#: includes/class-codeep-voice-frontend.php:125
+msgid "min"
+msgstr "Min."
+
+#. translators: short for seconds, shown as «2 min 50 sec»
+#. translators: short for seconds, shown as «8 min 12 sec»
+#: includes/class-codeep-voice-admin.php:278
+#: includes/class-codeep-voice-frontend.php:127
+msgid "sec"
+msgstr "Sek."
+
+#: includes/class-codeep-voice-admin.php:279
+msgid "minutes"
+msgstr "Minuten"
+
+#: includes/class-codeep-voice-admin.php:280
+msgid "hours"
+msgstr "Stunden"
+
+#: includes/class-codeep-voice-admin.php:283
+msgid "Could not download the voice from Hugging Face. Check your connection and press the button again. Nothing is lost."
+msgstr "Die Stimme konnte nicht von Hugging Face heruntergeladen werden. Prüfen Sie Ihre Internetverbindung und klicken Sie noch einmal auf die Schaltfläche. Es geht nichts verloren."
+
+#: includes/class-codeep-voice-admin.php:284
+msgid "This browser cannot keep the voice for this site, because the admin is not on HTTPS. Voicing still works, but the voice will download again each time you open this screen."
+msgstr "Dieser Browser kann die Stimme für diese Website nicht speichern, weil der Adminbereich nicht über HTTPS läuft. Das Vertonen funktioniert trotzdem, aber die Stimme wird bei jedem Öffnen dieser Seite erneut heruntergeladen."
+
+#. translators: 1: free space in the browser, 2: download size, for example 311 MB
+#: includes/class-codeep-voice-admin.php:286
+msgid "This browser has room for about %1$s, and the voice needs %2$s. Voicing still works, but the voice will download again next time. A private window or a nearly full disk usually causes this."
+msgstr "Dieser Browser hat noch Platz für etwa %1$s, die Stimme braucht %2$s. Das Vertonen funktioniert trotzdem, aber die Stimme wird beim nächsten Mal erneut heruntergeladen. Meist liegt das an einem privaten Fenster oder einem fast vollen Laufwerk."
+
+#: includes/class-codeep-voice-admin.php:287
+msgid "This browser does not let the plugin save progress, so closing this tab would start the post over. Leave it open until it finishes."
+msgstr "Das Plugin kann den Fortschritt in diesem Browser nicht speichern. Wenn Sie den Tab schließen, beginnt die Vertonung beim nächsten Mal von vorn. Lassen Sie den Tab geöffnet, bis sie abgeschlossen ist."
+
+#. translators: %s: list such as «2 code blocks, 1 table»
+#: includes/class-codeep-voice-admin.php:291
+msgid "Not read aloud: %s"
+msgstr "Wird nicht vorgelesen: %s"
+
+#: includes/class-codeep-voice-admin.php:292
+msgid "Code, tables and images are skipped on purpose. If something here should have been read, please tell us on the support forum."
+msgstr "Code, Tabellen und Bilder werden absichtlich übersprungen. Falls hier etwas hätte vorgelesen werden sollen, melden Sie es bitte im Support-Forum."
+
+#: includes/class-codeep-voice-admin.php:293
+msgid "Support forum"
+msgstr "Support-Forum"
+
+#: includes/class-codeep-voice-admin.php:294
+msgid "Image captions can be read too: turn them on in Settings."
+msgstr "Auch Bildunterschriften können vorgelesen werden. Aktivieren Sie die Option in den Einstellungen."
+
+#. translators: 1: id of the voice that was removed, 2: name of the voice used instead
+#: includes/class-codeep-voice-admin.php:341
+msgid "The voice chosen in Settings, %1$s, has been removed because its recordings have no documented license. %2$s is used instead, and audio you already made keeps playing."
+msgstr "Die in den Einstellungen gewählte Stimme %1$s wurde entfernt, weil für ihre Aufnahmen keine Lizenz dokumentiert ist. Stattdessen wird %2$s verwendet. Bereits erzeugtes Audio bleibt abspielbar."
+
+#. translators: 1: voice id that is no longer available, 2: name of the voice used instead
+#: includes/class-codeep-voice-admin.php:343
+msgid "The voice chosen in Settings, %1$s, is not available right now, so %2$s is used instead. This usually means the add-on that provided it is switched off."
+msgstr "Die in den Einstellungen gewählte Stimme %1$s ist gerade nicht verfügbar, deshalb wird %2$s verwendet. Meist ist die Erweiterung deaktiviert, die sie bereitstellt."
+
+#: includes/class-codeep-voice-admin.php:348
+msgid "Choose a voice"
+msgstr "Stimme auswählen"
+
+#: includes/class-codeep-voice-admin.php:355
+#: includes/class-codeep-voice-review.php:92
+#: includes/class-codeep-voice-settings.php:346
+msgid "You do not have permission to do that."
+msgstr "Sie sind dazu leider nicht berechtigt."
+
+#: includes/class-codeep-voice-admin.php:359
+msgid "Codeep Voice for Posts"
+msgstr "Codeep Voice für Beiträge"
+
+#: includes/class-codeep-voice-admin.php:361
+msgid "The voice is generated here, on your own computer, once per post. Visitors just get a plain MP3 and download nothing."
+msgstr "Die Audioversion entsteht hier auf Ihrem eigenen Computer, einmal pro Beitrag. Besucher erhalten nur die fertige MP3-Datei und laden sonst nichts herunter."
+
+#: includes/class-codeep-voice-admin.php:372
+msgid "This screen needs JavaScript."
+msgstr "Diese Seite benötigt JavaScript."
+
+#: includes/class-codeep-voice-admin.php:377
+msgid "Loading…"
+msgstr "Wird geladen …"
+
+#: includes/class-codeep-voice-editor.php:60
+msgid "Publish or save the post first, then voice it."
+msgstr "Veröffentlichen oder speichern Sie den Beitrag zuerst und vertonen Sie ihn dann."
+
+#: includes/class-codeep-voice-editor.php:61
+msgid "Open the Voice screen"
+msgstr "Codeep-Voice-Seite öffnen"
+
+#: includes/class-codeep-voice-editor.php:62
+msgid "This one is long. Voicing it on the Voice screen is safer, because the editor may reload under you."
+msgstr "Dieser Beitrag ist lang. Das Vertonen auf der Codeep-Voice-Seite ist sicherer, weil der Editor währenddessen unerwartet neu geladen werden kann."
+
+#: includes/class-codeep-voice-editor.php:63
+msgid "Listen"
+msgstr "Anhören"
+
+#: includes/class-codeep-voice-editor.php:64
+msgid "checking your computer…"
+msgstr "der Computer wird geprüft …"
+
+#: includes/class-codeep-voice-editor.php:65
+msgid "How long will it take?"
+msgstr "Wie lange dauert es?"
+
+#. translators: 1: current chunk, 2: total chunks
+#: includes/class-codeep-voice-editor.php:67
+msgid "chunk %1$s of %2$s"
+msgstr "Abschnitt %1$s von %2$s"
+
+#: includes/class-codeep-voice-frontend.php:117
+msgid "Audio version of this article"
+msgstr "Audioversion dieses Artikels"
+
+#: includes/class-codeep-voice-frontend.php:118
+#: includes/class-codeep-voice-frontend.php:132
+msgid "Listen to this article"
+msgstr "Diesen Artikel anhören"
+
+#: includes/class-codeep-voice-frontend.php:119
+msgid "Play"
+msgstr "Abspielen"
+
+#: includes/class-codeep-voice-frontend.php:120
+msgid "Pause"
+msgstr "Pause"
+
+#: includes/class-codeep-voice-frontend.php:121
+msgid "Position"
+msgstr "Position"
+
+#: includes/class-codeep-voice-frontend.php:122
+msgid "Playback speed"
+msgstr "Wiedergabegeschwindigkeit"
+
+#: includes/class-codeep-voice-frontend.php:123
+msgid "Download MP3"
+msgstr "MP3 herunterladen"
+
+#: includes/class-codeep-voice-frontend.php:146
+msgid "AI-generated voice"
+msgstr "KI-generierte Stimme"
+
+#: includes/class-codeep-voice-rest.php:68
+#: includes/class-codeep-voice-rest.php:177
+msgid "Post not found."
+msgstr "Beitrag nicht gefunden."
+
+#: includes/class-codeep-voice-rest.php:71
+msgid "File not found in the media library."
+msgstr "Datei in der Mediathek nicht gefunden."
+
+#: includes/class-codeep-voice-rest.php:77
+msgid "That file is not audio."
+msgstr "Das ist keine Audiodatei."
+
+#: includes/class-codeep-voice-rest.php:99
+msgid "This post is being saved in another tab. Try again in a moment."
+msgstr "Dieser Beitrag wird gerade in einem anderen Tab gespeichert. Bitte gleich noch einmal versuchen."
+
+#: includes/class-codeep-voice-rest.php:180
+msgid "You cannot edit this post."
+msgstr "Sie können diesen Beitrag nicht bearbeiten."
+
+#: includes/class-codeep-voice-review.php:75
+msgid "Several of your posts now have audio. If the plugin has been useful, a short review on WordPress.org helps other site owners find it."
+msgstr "Für mehrere Ihrer Beiträge gibt es jetzt eine Audioversion. Wenn Ihnen das Plugin nützlich war, hilft eine kurze Bewertung auf WordPress.org anderen Website-Betreibern, es zu finden."
+
+#: includes/class-codeep-voice-review.php:77
+msgid "Leave a review"
+msgstr "Bewertung schreiben"
+
+#: includes/class-codeep-voice-review.php:78
+msgid "Do not ask again"
+msgstr "Nicht mehr fragen"
+
+#: includes/class-codeep-voice-settings.php:47
+msgid "Heart, American, warm (default)"
+msgstr "Heart, amerikanisch, warm (Standard)"
+
+#: includes/class-codeep-voice-settings.php:48
+msgid "Bella, American, bright"
+msgstr "Bella, amerikanisch, hell"
+
+#: includes/class-codeep-voice-settings.php:49
+msgid "Nicole, American, soft"
+msgstr "Nicole, amerikanisch, sanft"
+
+#: includes/class-codeep-voice-settings.php:50
+msgid "Sarah, American, even"
+msgstr "Sarah, amerikanisch, ausgeglichen"
+
+#: includes/class-codeep-voice-settings.php:51
+msgid "Michael, American, male"
+msgstr "Michael, amerikanisch, männlich"
+
+#: includes/class-codeep-voice-settings.php:52
+msgid "Adam, American, male, deeper"
+msgstr "Adam, amerikanisch, männlich, tiefer"
+
+#: includes/class-codeep-voice-settings.php:53
+msgid "Emma, British, female"
+msgstr "Emma, britisch, weiblich"
+
+#: includes/class-codeep-voice-settings.php:54
+msgid "George, British, male"
+msgstr "George, britisch, männlich"
+
+#: includes/class-codeep-voice-settings.php:60
+msgid "Kristin, American, fast on any computer"
+msgstr "Kristin, amerikanisch, schnell auf jedem Computer"
+
+#: includes/class-codeep-voice-settings.php:64
+msgid "German, female (Supertonic 3)"
+msgstr "Deutsch, weiblich (Supertonic 3)"
+
+#: includes/class-codeep-voice-settings.php:65
+msgid "German, male (Supertonic 3)"
+msgstr "Deutsch, männlich (Supertonic 3)"
+
+#: includes/class-codeep-voice-settings.php:206
+msgid "Before the post"
+msgstr "Vor dem Beitrag"
+
+#: includes/class-codeep-voice-settings.php:207
+msgid "After the post"
+msgstr "Nach dem Beitrag"
+
+#: includes/class-codeep-voice-settings.php:208
+msgid "Only where I put the [codeep_voice] shortcode"
+msgstr "Nur dort, wo ich den Shortcode [codeep_voice] einfüge"
+
+#: includes/class-codeep-voice-settings.php:259
+#: includes/class-codeep-voice-settings.php:350
+msgid "Voice Settings"
+msgstr "Einstellungen für Codeep Voice"
+
+#: includes/class-codeep-voice-settings.php:260
+msgid "Settings"
+msgstr "Einstellungen"
+
+#. translators: %s: link to the license text
+#: includes/class-codeep-voice-settings.php:337
+msgid "The German voices are Supertonic 3 by Supertone. By using them you agree to their <a href=\"%s\" target=\"_blank\" rel=\"noopener\">OpenRAIL-M license</a>: among other rules, no medical advice, no impersonating people, and listeners must be told that the audio is machine generated. The player says so for you."
+msgstr "Die deutschen Stimmen stammen aus Supertonic 3 von Supertone. Wenn Sie sie nutzen, stimmen Sie der <a href=\"%s\" target=\"_blank\" rel=\"noopener\">OpenRAIL-M-Lizenz</a> zu. Sie untersagt unter anderem medizinische Beratung und die Vortäuschung einer fremden Identität. Außerdem müssen Zuhörer erfahren, dass die Audioversion maschinell erzeugt wurde. Der Player zeigt diesen Hinweis für Sie an."
+
+#: includes/class-codeep-voice-settings.php:374
+msgid "Changing this does not touch posts you already voiced. Voice them again to switch."
+msgstr "Eine Änderung wirkt sich nicht auf bereits vertonte Beiträge aus. Um die Stimme zu wechseln, müssen sie neu vertont werden."
+
+#: includes/class-codeep-voice-settings.php:381
+msgid "Default speed"
+msgstr "Standardgeschwindigkeit"
+
+#: includes/class-codeep-voice-settings.php:392
+msgid "Readers can still change it in the player."
+msgstr "Leser können sie im Player weiterhin ändern."
+
+#: includes/class-codeep-voice-settings.php:398
+#: includes/class-codeep-voice-settings.php:401
+msgid "Player position"
+msgstr "Position des Players"
+
+#: includes/class-codeep-voice-settings.php:415
+msgid "Image captions"
+msgstr "Bildunterschriften"
+
+#: includes/class-codeep-voice-settings.php:420
+msgid "Read image captions out loud"
+msgstr "Bildunterschriften vorlesen"
+
+#: includes/class-codeep-voice-settings.php:423
+msgid "Off by default: captions often repeat what the text already says."
+msgstr "Standardmäßig deaktiviert: Bildunterschriften wiederholen oft, was schon im Text steht."
+
+#: includes/class-codeep-voice-settings.php:433
+msgid "That is every setting there is. Everything else has a sensible default, and a plugin with forty switches is a plugin nobody configures."
+msgstr "Das sind alle Einstellungen. Alles andere hat sinnvolle Standardwerte, und ein Plugin mit vierzig Schaltern richtet niemand ein."
+
+#. translators: %s: number of code blocks
+#: assets/js/admin/skipped.js:36
+#, php-format
+msgid "%s code block"
+msgid_plural "%s code blocks"
+msgstr[0] "%s Codeblock"
+msgstr[1] "%s Codeblöcke"
+
+#. translators: %s: number of tables
+#: assets/js/admin/skipped.js:39
+#, php-format
+msgid "%s table"
+msgid_plural "%s tables"
+msgstr[0] "%s Tabelle"
+msgstr[1] "%s Tabellen"
+
+#. translators: %s: number of images
+#: assets/js/admin/skipped.js:42
+#, php-format
+msgid "%s image"
+msgid_plural "%s images"
+msgstr[0] "%s Bild"
+msgstr[1] "%s Bilder"
+
+#. translators: %s: number of image captions
+#: assets/js/admin/skipped.js:45
+#, php-format
+msgid "%s image caption"
+msgid_plural "%s image captions"
+msgstr[0] "%s Bildunterschrift"
+msgstr[1] "%s Bildunterschriften"
+
+#. translators: %s: number of embedded items, such as videos
+#: assets/js/admin/skipped.js:48
+#, php-format
+msgid "%s embed"
+msgid_plural "%s embeds"
+msgstr[0] "%s Einbettung"
+msgstr[1] "%s Einbettungen"
+
+#. translators: %s: number of pull quotes
+#: assets/js/admin/skipped.js:51
+#, php-format
+msgid "%s pull quote"
+msgid_plural "%s pull quotes"
+msgstr[0] "%s hervorgehobenes Zitat"
+msgstr[1] "%s hervorgehobene Zitate"
+
+#. translators: %s: number of form fields
+#: assets/js/admin/skipped.js:54
+#, php-format
+msgid "%s form field"
+msgid_plural "%s form fields"
+msgstr[0] "%s Formularfeld"
+msgstr[1] "%s Formularfelder"
+
+#. translators: %s: number of pieces of hidden text
+#: assets/js/admin/skipped.js:57
+#, php-format
+msgid "%s piece of hidden text"
+msgid_plural "%s pieces of hidden text"
+msgstr[0] "%s verborgener Text"
+msgstr[1] "%s verborgene Texte"
+
+#. translators: %s: number of figures
+#: assets/js/admin/skipped.js:60
+#, php-format
+msgid "%s figure"
+msgid_plural "%s figures"
+msgstr[0] "%s Abbildung"
+msgstr[1] "%s Abbildungen"
+
+#. translators: %s: number of other blocks
+#: assets/js/admin/skipped.js:63
+#, php-format
+msgid "%s other block"
+msgid_plural "%s other blocks"
+msgstr[0] "%s anderer Block"
+msgstr[1] "%s andere Blöcke"
+
+#: assets/js/admin/skipped.js:75
+msgctxt "skipped part of a post"
+msgid "code block"
+msgstr "Codeblock"
+
+#: assets/js/admin/skipped.js:76
+msgctxt "skipped part of a post"
+msgid "table"
+msgstr "Tabelle"
+
+#: assets/js/admin/skipped.js:77
+msgctxt "skipped part of a post"
+msgid "image"
+msgstr "Bild"
+
+#: assets/js/admin/skipped.js:78
+msgctxt "skipped part of a post"
+msgid "image caption"
+msgstr "Bildunterschrift"
+
+#: assets/js/admin/skipped.js:79
+msgctxt "skipped part of a post"
+msgid "embed"
+msgstr "Einbettung"
+
+#: assets/js/admin/skipped.js:80
+msgctxt "skipped part of a post"
+msgid "pull quote"
+msgstr "hervorgehobenes Zitat"
+
+#: assets/js/admin/skipped.js:81
+msgctxt "skipped part of a post"
+msgid "form field"
+msgstr "Formularfeld"
+
+#: assets/js/admin/skipped.js:82
+msgctxt "skipped part of a post"
+msgid "hidden text"
+msgstr "verborgener Text"
+
+#: assets/js/admin/skipped.js:83
+msgctxt "skipped part of a post"
+msgid "figure"
+msgstr "Abbildung"
+
+#: assets/js/admin/skipped.js:84
+msgctxt "skipped part of a post"
+msgid "other block"
+msgstr "anderer Block"
+
+#. translators: %s: download size, for example 311 MB
+#: includes/class-codeep-voice-admin.php
+msgid "First time only: the voice downloads once (%s), then this computer is measured for about a minute. Progress shows here."
+msgstr "Nur beim ersten Mal: Die Stimme wird einmal heruntergeladen (%s), danach wird die Leistung Ihres Computers etwa eine Minute lang getestet. Der Fortschritt erscheint hier."
+
+#. translators: 1: name of a faster voice, for example Kristin, 2: its download size, for example 61 MB
+#: includes/class-codeep-voice-admin.php
+msgid "No graphics acceleration here, so this voice is slow: a long post can take over an hour. %1$s is made for computers like this: many times faster, a %2$s download, a plainer voice."
+msgstr "Hier gibt es keine Grafikbeschleunigung, deshalb ist diese Stimme langsam: Ein langer Beitrag kann über eine Stunde dauern. %1$s ist für solche Computer gemacht: um ein Vielfaches schneller, %2$s Download, eine schlichtere Stimme."
